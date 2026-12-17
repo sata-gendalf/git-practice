@@ -1,1 +1,19 @@
-﻿<h1>Вход в аккаунт</h1>
+﻿<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Проверка логина и пароля</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Вход в аккаунт</h1>
+    <p>Учебная форма. Введи вымышленные данные.</p>
+    <form id="loginForm">
+        <p><label>Логин (от 3 символов) <input id="login" required></label></p>
+        <p><label>Пароль (от 8 символов) <input id="password" type="password" required></label></p>
+        <button type="submit">Проверить</button>
+        <p id="result" role="status"></p>
+    </form>
+</body>
+</html>
